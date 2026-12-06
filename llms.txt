@@ -1,0 +1,14 @@
+# axum-stack
+
+> Axum server utilities: shutdown, CORS, request ID, health routes, middleware stack. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [axum-stack](https://docs.rs/axum-stack): v1.0.0, Axum server utilities: shutdown, CORS, request ID, health routes, middleware stack
+
+## Docs
+
+- [axum-stack site](https://axum-stack.wyattau.com/)
+- [Source](https://github.com/WyattAu/axum-stack)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
